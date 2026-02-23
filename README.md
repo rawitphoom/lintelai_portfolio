@@ -1,1 +1,0 @@
-# lintelai_portfolio
