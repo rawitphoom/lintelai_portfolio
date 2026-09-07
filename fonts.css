@@ -1,0 +1,68 @@
+/* Local webfonts used by styles.css: 'Garet' and 'Agrandir'.
+   styles.css requests weights 400, 500, 600 and 700. Only 400/700/800 files
+   exist, so each face declares a weight range and the browser picks the
+   nearest real file instead of synthesising a fake bold. */
+
+/* ---------- Garet ---------- */
+
+@font-face {
+    font-family: 'Garet';
+    src: url('Fonts/garet/Garet-Book.woff2') format('woff2'),
+         url('Fonts/garet/Garet-Book.woff') format('woff'),
+         url('Fonts/garet/Garet-Book.ttf') format('truetype');
+    font-weight: 400 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Garet';
+    src: url('Fonts/garet-bold-1767868320-0/Garet-Bold.ttf') format('truetype');
+    font-weight: 600 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Garet';
+    src: url('Fonts/garet/Garet-Heavy.woff2') format('woff2'),
+         url('Fonts/garet/Garet-Heavy.woff') format('woff'),
+         url('Fonts/garet/Garet-Heavy.ttf') format('truetype');
+    font-weight: 800 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* ---------- Agrandir ---------- */
+
+@font-face {
+    font-family: 'Agrandir';
+    src: url('Fonts/Agrandir_Font_Family_(Fontmirror)/Agrandir%20Grand%20Light%20300.otf') format('opentype');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Agrandir';
+    src: url('Fonts/Agrandir_Font_Family_(Fontmirror)/Agrandir%20Regular%20400.otf') format('opentype');
+    font-weight: 400 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Agrandir';
+    src: url('Fonts/Agrandir_Font_Family_(Fontmirror)/Agrandir%20Text%20Bold%20700.otf') format('opentype');
+    font-weight: 600 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Agrandir';
+    src: url('Fonts/Agrandir_Font_Family_(Fontmirror)/Agrandir%20Grand%20Heavy%20800.otf') format('opentype');
+    font-weight: 800 900;
+    font-style: normal;
+    font-display: swap;
+}
